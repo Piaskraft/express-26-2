@@ -1,0 +1,1 @@
+Prosty serwer Express: statyki, middleware, /admin router, 404, 500.

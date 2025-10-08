@@ -1,0 +1,5 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 40px; }
+h1 { font-size: 40px; }
+nav a { margin-right: 10px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.banner { padding: 16px; border: 2px dashed #888; }
